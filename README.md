@@ -4,9 +4,19 @@ Source of truth for Labelle provider namespace ownership and versioned package-i
 
 ## Status
 
-`providers.json` is live and read by labelle-cli (`labelle providers resolve`) from
-`https://raw.githubusercontent.com/labelle-toolkit/labelle-registry/main/providers.json`.
-It uses registry schema 2 (provider contract §4, labelle-cli `docs/provider-contract-v1.md`):
+The registry publishes the same releases in two files on `main`, read by labelle-cli
+(`labelle providers resolve` and the no-provider hints):
+
+- `providers.v3.json`, registry schema 3. labelle-cli reads it from
+  `https://raw.githubusercontent.com/labelle-toolkit/labelle-registry/main/providers.v3.json`
+  once labelle-toolkit/labelle-cli#545 is released.
+- `providers.json`, registry schema 2, at
+  `https://raw.githubusercontent.com/labelle-toolkit/labelle-registry/main/providers.json`.
+  labelle-cli 2.x reads only this file and rejects any other schema
+  (`UnsupportedProviderSchema`), so it stays at schema 2. Newer CLIs read it only when
+  `providers.v3.json` answers HTTP 404.
+
+Schema 2 (provider contract §4, labelle-cli `docs/provider-contract-v1.md`):
 
 - each record pins one release: `package`, `repo`, `version`, the full `commit`, and the
   `sha256` of `https://codeload.github.com/<repo>/tar.gz/<commit>`;
@@ -15,8 +25,31 @@ It uses registry schema 2 (provider contract §4, labelle-cli `docs/provider-con
   (`--accept` checks them against the verified manifest);
 - `defaults` lists the exact releases `labelle init` proposes. It is empty for now.
 
-Adding a release means appending a record in a reviewed PR. Records are never edited or
-removed once a project may have pinned them.
+Schema 3 is schema 2 plus a required `command_contract` on every record: the exact range
+string that release's `plugin.labelle` declares at its pinned commit, e.g. `">=1.3.0 <1.6.0"`.
+The CLI uses it to suggest a release it supports, and `--accept` checks it against the
+verified manifest.
+
+Adding a release means appending a record to **both files** in the same reviewed PR:
+the same record in each, plus `command_contract` in `providers.v3.json`. Records are never
+edited or removed once a project may have pinned them, except when the owner withdraws
+a target (see below). `python3 scripts/check_registry.py`
+(run by CI on every PR) fails unless both files list the same defaults and records in the
+same order, and every `providers.v3.json` record carries a `command_contract`.
+
+### Withdrawn targets
+
+The CLI names the owner of a target from these records, so a record left for a target
+that can no longer build would send users to a provider that fails. When the owner
+withdraws a target, its records are removed.
+
+- `ios`: the records of [labelle-ios](https://github.com/labelle-toolkit/labelle-ios)
+  0.1.0, 0.2.0 and 0.3.0 were removed
+  ([#24](https://github.com/labelle-toolkit/labelle-registry/issues/24)). It supported only
+  the sokol backend, removed in
+  [labelle-assembler#913](https://github.com/labelle-toolkit/labelle-assembler/issues/913),
+  and the assembler refuses the `ios` target. `labelle build --platform=ios` gets no
+  provider suggestion until a new labelle-ios is released here.
 
 ## Planned responsibilities
 

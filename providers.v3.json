@@ -1,0 +1,186 @@
+{
+  "schema_version": 3,
+  "defaults": [],
+  "providers": [
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.2.0",
+      "commit": "8caa8aa16237d5d2f1cc3ee5cfa195ab5194768c",
+      "sha256": "bae68d39bedbef0ea6ed5607584e2398fab254bb5e0bf746a825781b52907b75",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.2.1"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.2.1",
+      "commit": "e14fa5bd8e60b67b5f712b6f3de7059515ae3922",
+      "sha256": "7479b6989ebb0194da8fcad5e4f4ffc6600f8c92b4f6a199888fa52b1e023470",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.2.1"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.3.0",
+      "commit": "537f2b6c79c8c6fac0cae446ff97f8c57bc02422",
+      "sha256": "749bceef56cc6cee4adf5eb06be3a59a833c220ff62bac6c45dbf9730d8593d5",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.4.1"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.3.1",
+      "commit": "e76df12d34d27d53b99287f6172e41a5278489f9",
+      "sha256": "014f477e14e3e07ca2a48a9bd17806ac1db38b6caea02a629acb7fdd1b5e6781",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.4.1"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.4.0",
+      "commit": "6bcad927e3ee33f20b523725452ddc00254979df",
+      "sha256": "01abb9779cc6018cd826ebd9698504772687605a8008f0a9a7d86a6cade3b40c",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.4.1"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.5.0",
+      "commit": "dadab4cdff7c8f4d6fe306a2bccb2ff5dc8ffefb",
+      "sha256": "648758a630c12405fe280998e107494b46b80528865bbff9e3103fffb0356602",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.4.1"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.2.0",
+      "commit": "1d669eea770ec74108f2bc30fa5a0aed5d5a27ad",
+      "sha256": "d9cf119d545f30c04935ee652bd77c8c718c47e4549f6023ba29ade2a7fe7e8e",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.0.0 <1.2.0"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.3.0",
+      "commit": "6aa21c6fd86cbb62b945f0cd274c1ce84a339ed3",
+      "sha256": "6f3768251e0aadcfcc5a11a12b4b68bab857e232d0ceb12e7ad7e39b70a36a44",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.3.0 <1.4.0"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.3.1",
+      "commit": "8f687b95541a3e7fa74532d1cc7abfcfe8f2310e",
+      "sha256": "571c018ad1e0cb887c2ca506bc2b2f236bb94ba5e7a70329417330b518b3f4ee",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.3.0 <1.4.0"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.3.2",
+      "commit": "7552d17211f8734940de963752f0a3065295cd90",
+      "sha256": "7ae7cfce0de6ee36173add831ad982e3a1eab5942e51b40ae2a62248c4c9923e",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.3.0 <1.6.0"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.4.0",
+      "commit": "f6b23a95d4ee6d5a94ab530402a6afd32884b378",
+      "sha256": "2b9c06223f813fe62af1363cd609da9f90a95cc6d6a5f80d7efce680a3176895",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.3.0 <1.6.0"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.5.0",
+      "commit": "e5dcac43b1a37ebe5312b89f6b8fa8ba58086d19",
+      "sha256": "0ea06f321d1ac43ba1241e2baa48ff8827f8af6450b40e3ffc7de227a301c707",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.3.0 <1.6.0"
+    },
+    {
+      "package": "sdl2",
+      "repo": "labelle-toolkit/labelle-sdl",
+      "version": "0.4.0",
+      "commit": "e26b2039957ed7a26c78d7708ad0528c407ed57e",
+      "sha256": "bea3dc3b0e7a2ede3c88e79cb55515a2d7c28dc703d13d009980e181284be6ab",
+      "namespace": "sdl2",
+      "targets": [],
+      "command_contract": ">=1.3.0 <1.6.0"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.6.0",
+      "commit": "7a656dfa11bae3305df1313839830ee6862446ef",
+      "sha256": "1eae568c4b1d853e376281e0787dce7fdd2d140ec2406e9f9d5a0a403a423943",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.4.1"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.6.0",
+      "commit": "a6a0ca04cbb2482e25fc6e8833e1fc57a7dabf69",
+      "sha256": "99615df980291f7a843b63cfa6332c266a84f1be3542b7e0237e05f32ce1e241",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.3.0 <1.6.0"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.8.0",
+      "commit": "2259e33f6e7d35a3644329ffe52142a56237313e",
+      "sha256": "91500cf22a07eac9dfb05e90addc06e1be8be891d4ae0de7e5494a14fc85d54e",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.4.1"
+    },
+    {
+      "package": "sdl2",
+      "repo": "labelle-toolkit/labelle-sdl",
+      "version": "0.5.0",
+      "commit": "7b211b0e41b7e12e1b57f7fe14597980371cffd7",
+      "sha256": "ef86560d00f184bee3e63ec5f807a4f3d844a6e55bdcaae453d4eb3ab17b699b",
+      "namespace": "sdl2",
+      "targets": [],
+      "command_contract": ">=1.3.0 <1.6.0"
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.7.0",
+      "commit": "6adcd3e6470184ba79f414eb1315b216a73d8691",
+      "sha256": "3d724e400f2230eb4df5e0a0a9803a0a152389154eb9ac11ef997126058d3ee3",
+      "namespace": "android",
+      "targets": ["android"],
+      "command_contract": ">=1.2.0 <1.4.1"
+    }
+  ]
+}
