@@ -36,6 +36,16 @@ edited or removed once a project may have pinned them. `python3 scripts/check_re
 (run by CI on every PR) fails unless both files list the same defaults and records in the
 same order, and every `providers.v3.json` record carries a `command_contract`.
 
+### Archived providers
+
+Records of archived providers stay, so old pins keep resolving (archived repos still
+serve their tarballs). They get no new releases.
+
+- `ios`: [labelle-ios](https://github.com/labelle-toolkit/labelle-ios) (0.1.0, 0.2.0,
+  0.3.0), archived as part of
+  [labelle-assembler#913](https://github.com/labelle-toolkit/labelle-assembler/issues/913).
+  It supported only the sokol backend, which was removed.
+
 ## Planned responsibilities
 
 - Reviewed namespace and target ownership records.
