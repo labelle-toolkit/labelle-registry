@@ -32,19 +32,24 @@ verified manifest.
 
 Adding a release means appending a record to **both files** in the same reviewed PR:
 the same record in each, plus `command_contract` in `providers.v3.json`. Records are never
-edited or removed once a project may have pinned them. `python3 scripts/check_registry.py`
+edited or removed once a project may have pinned them, except when the owner withdraws
+a target (see below). `python3 scripts/check_registry.py`
 (run by CI on every PR) fails unless both files list the same defaults and records in the
 same order, and every `providers.v3.json` record carries a `command_contract`.
 
-### Archived providers
+### Withdrawn targets
 
-Records of archived providers stay, so old pins keep resolving (archived repos still
-serve their tarballs). They get no new releases.
+The CLI names the owner of a target from these records, so a record left for a target
+that can no longer build would send users to a provider that fails. When the owner
+withdraws a target, its records are removed.
 
-- `ios`: [labelle-ios](https://github.com/labelle-toolkit/labelle-ios) (0.1.0, 0.2.0,
-  0.3.0), archived as part of
-  [labelle-assembler#913](https://github.com/labelle-toolkit/labelle-assembler/issues/913).
-  It supported only the sokol backend, which was removed.
+- `ios`: the records of [labelle-ios](https://github.com/labelle-toolkit/labelle-ios)
+  0.1.0, 0.2.0 and 0.3.0 were removed
+  ([#24](https://github.com/labelle-toolkit/labelle-registry/issues/24)). It supported only
+  the sokol backend, removed in
+  [labelle-assembler#913](https://github.com/labelle-toolkit/labelle-assembler/issues/913),
+  and the assembler refuses the `ios` target. `labelle build --platform=ios` gets no
+  provider suggestion until a new labelle-ios is released here.
 
 ## Planned responsibilities
 
