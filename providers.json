@@ -154,6 +154,15 @@
       "sha256": "ef86560d00f184bee3e63ec5f807a4f3d844a6e55bdcaae453d4eb3ab17b699b",
       "namespace": "sdl2",
       "targets": []
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.7.0",
+      "commit": "6adcd3e6470184ba79f414eb1315b216a73d8691",
+      "sha256": "3d724e400f2230eb4df5e0a0a9803a0a152389154eb9ac11ef997126058d3ee3",
+      "namespace": "android",
+      "targets": ["android"]
     }
   ]
 }
