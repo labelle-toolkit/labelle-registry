@@ -120,24 +120,6 @@
       "targets": []
     },
     {
-      "package": "ios",
-      "repo": "labelle-toolkit/labelle-ios",
-      "version": "0.1.0",
-      "commit": "69941fbaf633a566f71ae5ddae9525ef0391fd1e",
-      "sha256": "d541c0fa7ce3bae653dd715c560396f4d64d8b99a741e95ca50d977f0d8fc720",
-      "namespace": null,
-      "targets": ["ios"]
-    },
-    {
-      "package": "ios",
-      "repo": "labelle-toolkit/labelle-ios",
-      "version": "0.2.0",
-      "commit": "f17f7bb275d205069fc41c01b12d8eefae092159",
-      "sha256": "d49f0e12efd73f6ca1532725ef6b450929ab594594eb21d9c978fb9e9c4a1cc1",
-      "namespace": "ios",
-      "targets": ["ios"]
-    },
-    {
       "package": "android",
       "repo": "labelle-toolkit/labelle-android",
       "version": "0.6.0",
@@ -163,15 +145,6 @@
       "sha256": "91500cf22a07eac9dfb05e90addc06e1be8be891d4ae0de7e5494a14fc85d54e",
       "namespace": "android",
       "targets": ["android"]
-    },
-    {
-      "package": "ios",
-      "repo": "labelle-toolkit/labelle-ios",
-      "version": "0.3.0",
-      "commit": "04637b2da4d1f2cd4877a859bc1af45227b10c8f",
-      "sha256": "3cd89bfdbf98b8d5934815d1770fe9089f0299a09d1331f12d1383d8f0628e71",
-      "namespace": "ios",
-      "targets": ["ios"]
     },
     {
       "package": "sdl2",
