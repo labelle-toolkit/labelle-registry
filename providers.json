@@ -181,6 +181,15 @@
       "sha256": "88dd8dea696f178f1430901197f9413ec110435ecee3e3cb5c8faf96024b7e76",
       "namespace": "web",
       "targets": ["wasm"]
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.11.1",
+      "commit": "44b0e6f3f49bb86da59168137c83be9dd0911010",
+      "sha256": "43058931cf8403edd19bbb36c5024c4dfdc2b9e2fad50cffe4157f8a73004db7",
+      "namespace": "android",
+      "targets": ["android"]
     }
   ]
 }
