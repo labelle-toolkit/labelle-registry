@@ -211,6 +211,16 @@
       "namespace": "android",
       "targets": ["android"],
       "command_contract": ">=1.2.0 <1.4.1"
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.9.0",
+      "commit": "7ef488016548561dbe26dc06adc94b9e587ea9d6",
+      "sha256": "11349313e58f2c117e9fa659dd05d3781f5f5174fccbdbabab7335835bed9e7e",
+      "namespace": "web",
+      "targets": ["wasm"],
+      "command_contract": ">=1.3.0 <1.6.0"
     }
   ]
 }
