@@ -163,6 +163,24 @@
       "sha256": "3d724e400f2230eb4df5e0a0a9803a0a152389154eb9ac11ef997126058d3ee3",
       "namespace": "android",
       "targets": ["android"]
+    },
+    {
+      "package": "android",
+      "repo": "labelle-toolkit/labelle-android",
+      "version": "0.11.0",
+      "commit": "ca9e5599136e15d46d4f33f4e29dc103a28bdabe",
+      "sha256": "e5c1588de065a1ea67c9d5d93197e0848aceac6cba77c0745c668de51abe3252",
+      "namespace": "android",
+      "targets": ["android"]
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.8.1",
+      "commit": "e358a94e271fb1363b65b796ba217d6c1e9d1564",
+      "sha256": "88dd8dea696f178f1430901197f9413ec110435ecee3e3cb5c8faf96024b7e76",
+      "namespace": "web",
+      "targets": ["wasm"]
     }
   ]
 }
