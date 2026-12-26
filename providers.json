@@ -199,6 +199,15 @@
       "sha256": "11349313e58f2c117e9fa659dd05d3781f5f5174fccbdbabab7335835bed9e7e",
       "namespace": "web",
       "targets": ["wasm"]
+    },
+    {
+      "package": "web",
+      "repo": "labelle-toolkit/labelle-web",
+      "version": "0.10.0",
+      "commit": "20e89579cc45764c419b14cf752a5be4097d5fbf",
+      "sha256": "5e661ee04e306beeb394cb3ea43d96d939dbd218503dc97ddbd574b4a9981a7a",
+      "namespace": "web",
+      "targets": ["wasm"]
     }
   ]
 }
